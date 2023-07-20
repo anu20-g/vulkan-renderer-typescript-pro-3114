@@ -1,0 +1,8 @@
+{
+  "name": "vulkan-renderer-typescript-pro-3114",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.18",
+    "prisma": "^5.0"
+  }
+}
